@@ -1,5 +1,5 @@
 # 💫 About Me:
-🛠️ Fullstack & backend engineer with 4 YOE building exciting things!<br>⚡Interested in Agentic AI, Automation and Fintech<br>🧠 Currently learning LiveKit for the development of voice powered AI Agents.
+🛠️ Fullstack & backend engineer with 5 YOE building exciting things!<br>⚡Interested in Agentic AI, Automation and Fintech and Healthtech<br>🧠 Currently learning LiveKit for the development of voice powered AI Agents.
 
 
 ## 🌐 Socials:
